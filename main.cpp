@@ -14,7 +14,7 @@ constexpr wchar_t settings[] = L"Software\\HotspotReminder";
 constexpr wchar_t runKey[] = L"Software\\Microsoft\\Windows\\CurrentVersion\\Run";
 constexpr wchar_t app[] = L"HotspotReminder";
 constexpr wchar_t title[] = L"热点提示器";
-constexpr wchar_t warning[] = L"热点网络连接中";
+constexpr wchar_t warning[] = L"移动热点连接中";
 constexpr UINT trayEvent = WM_APP + 1;
 HWND mainWnd, overlay, editor, startup, statusLabel;
 HFONT uiFont, alertFont;
